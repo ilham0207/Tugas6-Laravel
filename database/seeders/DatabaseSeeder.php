@@ -60,5 +60,13 @@ class DatabaseSeeder extends Seeder
                 'description' => 'Kisah romantis klasik antara Elizabeth Bennet dan Mr. Darcy.'
             ],
         ]);
+        
+        // ✅ Tambahkan user admin di bawah ini
+    \App\Models\User::create([
+        'name' => 'Admin',
+        'email' => 'admin@example.com',
+        'password' => bcrypt('password'),
+        'role' => 'admin',
+    ]);
     }
 }
